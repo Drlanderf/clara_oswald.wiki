@@ -1,0 +1,1 @@
+probably explanations on how to configure the bot once on the server
