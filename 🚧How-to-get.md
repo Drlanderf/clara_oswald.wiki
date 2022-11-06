@@ -1,1 +1,1 @@
-probably explanations of how to get the bot on his discord server
+probably explanations on how to invite the bot on his server
