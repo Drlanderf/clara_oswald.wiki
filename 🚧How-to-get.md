@@ -1,0 +1,1 @@
+probably explanations of how to get the bot on his discord server
