@@ -1,4 +1,6 @@
-## List of own properties configurable with the slashcommand dbset
+## List of own properties 
+
+configurable with the slashcommand dbset
 
 | PROPERTY | REQUIERED | FORMAT | DESCRIPTION |
 | - | - | - | - |
@@ -23,5 +25,31 @@
 | testingReplyVar01 | OPTIONNAL FOR INIT SETUP | STRING | A character string that will be tested with each message created (ormis bot), if the message created contains the character string then => replyVar01 |
 | replyVar00 | OPTIONNAL FOR INIT SETUP | STRING | a character string in response to the condition => testingReplyVar00 |
 | replyVar01 | OPTIONNAL FOR INIT SETUP | STRING | a character string in response to the condition => testingReplyVar01 |
+
+## Command List 
+
+(recommand to setup permissions as admin command)
+
+- ### Basic Moderation slashcommand :
+| COMMAND NAME | DESCRIPTION | RETURN | 
+| - | - | - |
+| [BAN] | Ban the desired member by deleting X message.s (default factory) | Returns a hidden message to the user indicating what the command did |
+| [CLEAR] | clear a message amount in the current channel | Returns a hidden message to the user indicating what the command did |
+| [KICK] | Kick the desired member | Returns a hidden message to the user indicating what the command did |
+| [TIMEOUT] | Timeout the member during X | Returns a hidden message to the user indicating what the command did |
+|  |  |  |
+
+- ### Basic tools command :
+| COMMAND NAME | DESCRIPTION | RETURN | 
+| - | - | - |
+| [database] | Return information from DB | Returns message |
+| [dbset] | Allows you to set options such as auto replies | Returns message to the user indicating what the command did |
+| [embed] | Return an embed | Returns message to the user including the default embed generated |
+| [ping] | Return my ping | Returns message to the user indicating the API ping and the bot ping |
+| [talkasbot] | Send a message as the bot in the current channel |  |
+| [twitch-check] | Setup the twitch  notification | Returns message to the user indicating what the command did |
+| [youtube-check] | Setup the youtube notification | Returns message to the user indicating what the command did |
+|  |  |  |
+
 
 
