@@ -1,3 +1,5 @@
+## List of own properties configurable with the slashcommand dbset
+
 | PROPERTY | REQUIERED | FORMAT | DESCRIPTION |
 | - | - | - | - |
 | guildJoinChannel | TRUE | STRING | ID of your Join channel |
