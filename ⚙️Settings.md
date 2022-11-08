@@ -1,7 +1,5 @@
-### probably explanations on how to configure the bot once on the server
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec aliquet porttitor mauris, sed porta ligula placerat quis. Duis feugiat elit justo, ac vulputate leo cursus a. Mauris egestas lectus vitae mollis cursus. Integer aliquam neque nibh, a sollicitudin lorem condimentum a. Mauris diam enim, varius posuere iaculis lobortis, malesuada et lectus. Quisque laoreet, ex in varius posuere, quam quam facilisis mauris, id posuere dolor neque eget ex. Nunc mollis ex et velit malesuada, nec eleifend ipsum lacinia. Aliquam luctus molestie tellus, ut dictum lectus. Integer id nibh non neque condimentum pretium. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Integer euismod erat mi, quis finibus tellus posuere quis.
-
-Vestibulum dictum condimentum ex, at maximus ligula rutrum eu. Duis interdum sit amet urna molestie ullamcorper. Aenean pretium odio nec sapien consequat aliquam. Sed sed sagittis urna, nec interdum felis. Vestibulum accumsan lectus at risus sollicitudin bibendum. Integer lorem nunc, scelerisque at nibh id, lacinia dictum quam. Maecenas lacinia euismod fermentum. Proin condimentum neque mauris, et auctor dolor mattis id. Etiam aliquet massa luctus rutrum molestie. Ut faucibus, ante non porta porttitor, odio ante fermentum ex, venenatis convallis ex dui vel magna. Proin rutrum libero ac faucibus porta. Nunc maximus sem ac lorem fermentum consequat.
-
-Nullam eu dignissim nibh. Integer tempor nulla nec felis interdum posuere. Donec ligula risus, vehicula vitae condimentum ac, posuere vel turpis. Interdum et malesuada fames ac ante ipsum primis in faucibus. In ac scelerisque nulla. Donec imperdiet vulputate felis et malesuada. Cras in tellus neque. Vivamus non semper enim, et iaculis tortor. Fusce molestie semper nisi eget finibus.
+|Property|Requiered|Format|
+|-|-|-|
+|guildJoinChannel|3       ||
+|guildLeavingChannel|12      ||
+|guildLeavingChannel|12      ||
