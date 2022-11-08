@@ -25,6 +25,7 @@ configurable with the slashcommand dbset
 | testingReplyVar01 | OPTIONNAL FOR INIT SETUP | STRING | A character string that will be tested with each message created (ormis bot), if the message created contains the character string then => replyVar01 |
 | replyVar00 | OPTIONNAL FOR INIT SETUP | STRING | a character string in response to the condition => testingReplyVar00 |
 | replyVar01 | OPTIONNAL FOR INIT SETUP | STRING | a character string in response to the condition => testingReplyVar01 |
+|  |  |  |  |
 
 ## Command List 
 
