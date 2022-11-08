@@ -1,4 +1,8 @@
-### What I am and what i actually do (08 / 11 / 2022)
+# The reason behind this project
+
+The reason behind this project is simple, I was tired of seeing freeware bots offering limited features, and that paid features had always been features that made me want, so I decided to develop this open-source and accessible bot to all in different ways, indeed different choices are available to you in order to use this discord bot !
+
+## What I am and what i actually do (08 / 11 / 2022)
 
 Access a database to store server settings.
 - Fully personalized welcome message with predefined image. (🚧 allow to change the image by everyone)
